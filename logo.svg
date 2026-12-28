@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 190" role="img" aria-labelledby="logo-title logo-desc">
+  <title id="logo-title">Zero Degree C</title>
+  <desc id="logo-desc">Blue Zero Degree C logo with a snowflake in the O and the slogan: We’ll keep you cool when it’s hot.</desc>
+  <defs>
+    <linearGradient id="wordmark" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#1749b8"/>
+      <stop offset="1" stop-color="#328de5"/>
+    </linearGradient>
+    <linearGradient id="snowflake-disc" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1745b5"/>
+      <stop offset="1" stop-color="#237cde"/>
+    </linearGradient>
+  </defs>
+  <g font-family="Arial Black, Manrope, Arial, sans-serif" font-weight="900" fill="url(#wordmark)">
+    <text x="3" y="125" font-size="143" letter-spacing="-9">ZER</text>
+    <text x="401" y="70" font-family="Manrope, Arial, sans-serif" font-size="53" font-weight="800">°</text>
+    <text x="446" y="125" font-size="143" letter-spacing="-7">C</text>
+  </g>
+  <circle cx="350" cy="78" r="49" fill="url(#snowflake-disc)"/>
+  <circle cx="350" cy="78" r="42" fill="none" stroke="#75ccff" stroke-width="2.5"/>
+  <g fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M350 48v60M324 63l52 30M324 93l52-30"/>
+    <path d="m350 48-6 8m6-8 6 8m-32 7 10 1m-10-1 3-10m49 39-10-1m10 1-3 10m-49-10-3 10m3-10 10 1m39-29 3-10m-3 10-10-1m-8-18-6 8m6-8 6 8m-32 38-6 8m6-8 6 8m26-8 6 8m-6-8-6 8"/>
+  </g>
+  <g fill="none" stroke="#328de5" stroke-width="2.5">
+    <path d="M4 169h76M582 169h74"/>
+  </g>
+  <text x="91" y="177" fill="#1852bd" font-family="Manrope, Arial Narrow, Arial, sans-serif" font-size="20" font-weight="800" letter-spacing=".4" textLength="480" lengthAdjust="spacingAndGlyphs">WE’LL KEEP YOU COOL WHEN IT’S HOT</text>
+</svg>
